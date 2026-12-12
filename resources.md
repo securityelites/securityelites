@@ -637,3 +637,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [GitHub bug bounty payouts hit $967,280 in 2026 as AI-assisted hunting lifts reports](https://securityelites.com/news/github-bug-bounty-payouts-ai-assisted-hunting/) — *Security news* (2026-12-12)
 - [Ledger flaw can expose private keys on Taproot accounts in 8 crypto apps](https://securityelites.com/news/ledger-signing-flaw-private-keys-eight-apps/) — *Security news* (2026-12-12)
 - [Video game lures slowed AI attack agents in Tracebit's AWS test](https://securityelites.com/news/video-game-lures-distract-ai-attack-agents/) — *Security news* (2026-12-12)
+- [AI Agent Security Checklist: 50 Controls for Developers and Enterprises](https://securityelites.com/agentic-ai-security/ai-agent-security-checklist/) — *Agentic AI* (2026-12-12)

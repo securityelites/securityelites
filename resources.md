@@ -636,3 +636,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Embedding Poisoning Attacks - How attackers corrupts AI Retrieval Systems and Controls](https://securityelites.com/rag-security-guide/embedding-poisoning/) — *OWASP LLM Top 10* (2026-12-12)
 - [GitHub bug bounty payouts hit $967,280 in 2026 as AI-assisted hunting lifts reports](https://securityelites.com/news/github-bug-bounty-payouts-ai-assisted-hunting/) — *Security news* (2026-12-12)
 - [Ledger flaw can expose private keys on Taproot accounts in 8 crypto apps](https://securityelites.com/news/ledger-signing-flaw-private-keys-eight-apps/) — *Security news* (2026-12-12)
+- [Video game lures slowed AI attack agents in Tracebit's AWS test](https://securityelites.com/news/video-game-lures-distract-ai-attack-agents/) — *Security news* (2026-12-12)

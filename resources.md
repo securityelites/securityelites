@@ -638,3 +638,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Ledger flaw can expose private keys on Taproot accounts in 8 crypto apps](https://securityelites.com/news/ledger-signing-flaw-private-keys-eight-apps/) — *Security news* (2026-12-12)
 - [Video game lures slowed AI attack agents in Tracebit's AWS test](https://securityelites.com/news/video-game-lures-distract-ai-attack-agents/) — *Security news* (2026-12-12)
 - [AI Agent Security Checklist: 50 Controls for Developers and Enterprises](https://securityelites.com/agentic-ai-security/ai-agent-security-checklist/) — *Agentic AI* (2026-12-12)
+- [Suspected ShinyHunters affiliate scanned 1.8 million Android apps for secrets](https://securityelites.com/news/shinyhunters-affiliate-scanned-android-apps-secrets/) — *Security news* (2026-12-12)

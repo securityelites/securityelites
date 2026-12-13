@@ -641,3 +641,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Suspected ShinyHunters affiliate scanned 1.8 million Android apps for secrets](https://securityelites.com/news/shinyhunters-affiliate-scanned-android-apps-secrets/) — *Security news* (2026-12-12)
 - [MCP Server Misconfiguration](https://securityelites.com/mcp-security/mcp-server-misconfiguration/) — *MCP Security* (2026-12-12)
 - [EVE Online developer Fenris Creations says breach exposed players' real names](https://securityelites.com/news/eve-online-data-breach-real-identities/) — *Security news* (2026-12-12)
+- [Authentication Bypass Techniques and Defences](https://securityelites.com/ethical-hacking-roadmap/authentication-bypass/) — *Authentication Bypass* (2026-12-13)

@@ -642,3 +642,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [MCP Server Misconfiguration](https://securityelites.com/mcp-security/mcp-server-misconfiguration/) — *MCP Security* (2026-12-12)
 - [EVE Online developer Fenris Creations says breach exposed players' real names](https://securityelites.com/news/eve-online-data-breach-real-identities/) — *Security news* (2026-12-12)
 - [Authentication Bypass Techniques and Defences](https://securityelites.com/ethical-hacking-roadmap/authentication-bypass/) — *Authentication Bypass* (2026-12-13)
+- [Securing LLM Batch and Async Jobs](https://securityelites.com/llm-security/llm-batch-job-security/) — *OWASP LLM Top 10* (2026-12-13)

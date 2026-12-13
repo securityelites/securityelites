@@ -643,3 +643,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [EVE Online developer Fenris Creations says breach exposed players' real names](https://securityelites.com/news/eve-online-data-breach-real-identities/) — *Security news* (2026-12-12)
 - [Authentication Bypass Techniques and Defences](https://securityelites.com/ethical-hacking-roadmap/authentication-bypass/) — *Authentication Bypass* (2026-12-13)
 - [Securing LLM Batch and Async Jobs](https://securityelites.com/llm-security/llm-batch-job-security/) — *OWASP LLM Top 10* (2026-12-13)
+- [AI Red Team Checklist](https://securityelites.com/ai-red-teaming-guide/ai-red-team-checklist/) — *Red Team* (2026-12-13)

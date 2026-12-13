@@ -644,3 +644,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Authentication Bypass Techniques and Defences](https://securityelites.com/ethical-hacking-roadmap/authentication-bypass/) — *Authentication Bypass* (2026-12-13)
 - [Securing LLM Batch and Async Jobs](https://securityelites.com/llm-security/llm-batch-job-security/) — *OWASP LLM Top 10* (2026-12-13)
 - [AI Red Team Checklist](https://securityelites.com/ai-red-teaming-guide/ai-red-team-checklist/) — *Red Team* (2026-12-13)
+- [RAG Document Security](https://securityelites.com/rag-security-guide/rag-document-security/) — *OWASP LLM Top 10* (2026-12-13)

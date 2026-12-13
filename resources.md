@@ -645,3 +645,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Securing LLM Batch and Async Jobs](https://securityelites.com/llm-security/llm-batch-job-security/) — *OWASP LLM Top 10* (2026-12-13)
 - [AI Red Team Checklist](https://securityelites.com/ai-red-teaming-guide/ai-red-team-checklist/) — *Red Team* (2026-12-13)
 - [RAG Document Security](https://securityelites.com/rag-security-guide/rag-document-security/) — *OWASP LLM Top 10* (2026-12-13)
+- [Tracebit: planted Tetris-style games slowed AI agents probing an AWS test environment](https://securityelites.com/news/tracebit-games-slow-ai-attack-agents-aws/) — *Security news* (2026-12-13)

@@ -656,3 +656,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [AI Red Team Scoping and Rules of Engagement](https://securityelites.com/ai-red-teaming-guide/ai-red-team-scoping/) — *Red Team* (2026-12-14)
 - [Akira ransomware infrastructure seized in Operation Dystopia, suspect held in Romania](https://securityelites.com/news/akira-ransomware-takedown-operation-dystopia/) — *Security news* (2026-12-14)
 - [Insecure Inter-Agent Communication](https://securityelites.com/agentic-ai-security/inter-agent-communication-security/) — *Agentic AI* (2026-12-14)
+- [AI-driven NemesIIS attacks hit NASA, DOE and dozens of US agencies, firms say](https://securityelites.com/news/nemesiis-attacks-us-government-artex-webshells/) — *Security news* (2026-12-14)

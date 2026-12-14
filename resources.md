@@ -652,3 +652,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [AiSOC open-source AI security operations platform keeps humans in charge](https://securityelites.com/news/aisoc-open-source-ai-security-operations-center/) — *Security news* (2026-12-14)
 - [MCP Supply Chain Attacks](https://securityelites.com/mcp-security/mcp-supply-chain-attacks/) — *MCP Security* (2026-12-14)
 - [WebSocket Security Testing - Test web socket vulnerabilities safely](https://securityelites.com/ethical-hacking-roadmap/websocket-security-testing/) — *Web Application Security* (2026-12-14)
+- [Vite flaw CVE-2026-140097 exploited to plant backdoor that steals AI coding tool logins](https://securityelites.com/news/vite-flaw-backdoor-steals-ai-coding-logins/) — *Security news* (2026-12-14)

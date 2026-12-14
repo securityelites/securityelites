@@ -647,3 +647,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [RAG Document Security](https://securityelites.com/rag-security-guide/rag-document-security/) — *OWASP LLM Top 10* (2026-12-13)
 - [Tracebit: planted Tetris-style games slowed AI agents probing an AWS test environment](https://securityelites.com/news/tracebit-games-slow-ai-attack-agents-aws/) — *Security news* (2026-12-13)
 - [MCP Security Scanner: How It Works](https://securityelites.com/mcp-security/mcp-security-scanner/) — *MCP Security* (2026-12-13)
+- [Woolworths hit by two cyberattacks, stores in Australia and New Zealand short of stock](https://securityelites.com/news/woolworths-cyberattacks-disrupt-stock-australia-new-zealand/) — *Security news* (2026-12-14)

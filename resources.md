@@ -655,3 +655,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Vite flaw CVE-2026-140097 exploited to plant backdoor that steals AI coding tool logins](https://securityelites.com/news/vite-flaw-backdoor-steals-ai-coding-logins/) — *Security news* (2026-12-14)
 - [AI Red Team Scoping and Rules of Engagement](https://securityelites.com/ai-red-teaming-guide/ai-red-team-scoping/) — *Red Team* (2026-12-14)
 - [Akira ransomware infrastructure seized in Operation Dystopia, suspect held in Romania](https://securityelites.com/news/akira-ransomware-takedown-operation-dystopia/) — *Security news* (2026-12-14)
+- [Insecure Inter-Agent Communication](https://securityelites.com/agentic-ai-security/inter-agent-communication-security/) — *Agentic AI* (2026-12-14)

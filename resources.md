@@ -651,3 +651,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Sophos: healthcare's median ransom payment hits $1.5m as stolen logins lead](https://securityelites.com/news/sophos-healthcare-ransomware-median-payment/) — *Security news* (2026-12-14)
 - [AiSOC open-source AI security operations platform keeps humans in charge](https://securityelites.com/news/aisoc-open-source-ai-security-operations-center/) — *Security news* (2026-12-14)
 - [MCP Supply Chain Attacks](https://securityelites.com/mcp-security/mcp-supply-chain-attacks/) — *MCP Security* (2026-12-14)
+- [WebSocket Security Testing - Test web socket vulnerabilities safely](https://securityelites.com/ethical-hacking-roadmap/websocket-security-testing/) — *Web Application Security* (2026-12-14)

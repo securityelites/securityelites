@@ -649,3 +649,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [MCP Security Scanner: How It Works](https://securityelites.com/mcp-security/mcp-security-scanner/) — *MCP Security* (2026-12-13)
 - [Woolworths hit by two cyberattacks, stores in Australia and New Zealand short of stock](https://securityelites.com/news/woolworths-cyberattacks-disrupt-stock-australia-new-zealand/) — *Security news* (2026-12-14)
 - [Sophos: healthcare's median ransom payment hits $1.5m as stolen logins lead](https://securityelites.com/news/sophos-healthcare-ransomware-median-payment/) — *Security news* (2026-12-14)
+- [AiSOC open-source AI security operations platform keeps humans in charge](https://securityelites.com/news/aisoc-open-source-ai-security-operations-center/) — *Security news* (2026-12-14)

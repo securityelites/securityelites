@@ -658,3 +658,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Insecure Inter-Agent Communication](https://securityelites.com/agentic-ai-security/inter-agent-communication-security/) — *Agentic AI* (2026-12-14)
 - [AI-driven NemesIIS attacks hit NASA, DOE and dozens of US agencies, firms say](https://securityelites.com/news/nemesiis-attacks-us-government-artex-webshells/) — *Security news* (2026-12-14)
 - [Pinecone Security Configuration Guide](https://securityelites.com/rag-security-guide/pinecone-security/) — *AI in Security* (2026-12-15)
+- [Measuring AI Red Team Results: Metrics That Matter](https://securityelites.com/ai-red-teaming-guide/ai-red-team-metrics/) — *Red Team* (2026-12-15)

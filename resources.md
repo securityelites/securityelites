@@ -660,3 +660,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Pinecone Security Configuration Guide](https://securityelites.com/rag-security-guide/pinecone-security/) — *AI in Security* (2026-12-15)
 - [Measuring AI Red Team Results: Metrics That Matter](https://securityelites.com/ai-red-teaming-guide/ai-red-team-metrics/) — *Red Team* (2026-12-15)
 - [PII in Vector Databases: Detection and Removal](https://securityelites.com/rag-security-guide/pii-in-vector-databases/) — *OWASP LLM Top 10* (2026-12-15)
+- [Red Teaming AI Chatbots: A Step-by-Step Engagement](https://securityelites.com/ai-red-teaming-guide/red-teaming-ai-chatbots/) — *Red Team* (2026-12-15)

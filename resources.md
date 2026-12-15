@@ -663,3 +663,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Red Teaming AI Chatbots: A Step-by-Step Engagement](https://securityelites.com/ai-red-teaming-guide/red-teaming-ai-chatbots/) — *Red Team* (2026-12-15)
 - [Apple holds back Watch listening features after privacy complaints and a state review](https://securityelites.com/news/apple-delays-watch-siri-recap-live-rewind/) — *Security news* (2026-12-15)
 - [AI Agent Incident Response](https://securityelites.com/agentic-ai-security/ai-agent-incident-response/) — *Agentic AI* (2026-12-15)
+- [US charges Chinese national over internet services for Myanmar scam compound](https://securityelites.com/news/wu-huagang-laos-mobile-scam-compound-charges/) — *Security news* (2026-12-15)

@@ -666,3 +666,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [US charges Chinese national over internet services for Myanmar scam compound](https://securityelites.com/news/wu-huagang-laos-mobile-scam-compound-charges/) — *Security news* (2026-12-15)
 - [MCP Server Monitoring](https://securityelites.com/mcp-security/mcp-server-monitoring/) — *MCP Security* (2026-12-15)
 - [AI-driven attack hijacks DEUTZ SerDia updates to push credential stealer](https://securityelites.com/news/deutz-serdia-update-hijack-infostealer/) — *Security news* (2026-12-15)
+- [LLM Rate Limiting and Abuse Prevention](https://securityelites.com/llm-security/llm-rate-limiting/) — *OWASP LLM Top 10* (2026-12-16)

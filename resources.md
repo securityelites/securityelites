@@ -675,3 +675,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Allstate says November outage was caused by AI-driven cyberattacks, in SEC filing](https://securityelites.com/news/allstate-outage-ai-driven-cyberattacks-sec-filing/) — *Security news* (2026-12-16)
 - [RAG Retrieval Manipulation : How Attackers Poison Search Results in AI Systems](https://securityelites.com/rag-security-guide/rag-retrieval-manipulation/) — *LLM Hacking* (2026-12-16)
 - [MCP Security Benchmark : Measure and Score Your MCP Server Safely](https://securityelites.com/mcp-security/mcp-security-benchmark/) — *MCP Security* (2026-12-16)
+- [RAG Threat Modelling](https://securityelites.com/rag-security-guide/rag-threat-modelling/) — *OWASP LLM Top 10* (2026-12-16)

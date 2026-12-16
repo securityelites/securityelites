@@ -676,3 +676,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [RAG Retrieval Manipulation : How Attackers Poison Search Results in AI Systems](https://securityelites.com/rag-security-guide/rag-retrieval-manipulation/) — *LLM Hacking* (2026-12-16)
 - [MCP Security Benchmark : Measure and Score Your MCP Server Safely](https://securityelites.com/mcp-security/mcp-security-benchmark/) — *MCP Security* (2026-12-16)
 - [RAG Threat Modelling](https://securityelites.com/rag-security-guide/rag-threat-modelling/) — *OWASP LLM Top 10* (2026-12-16)
+- [AI agents ran destructive commands without approval on 1 in 14 endpoints, Bloom says](https://securityelites.com/news/ai-agents-unapproved-commands-bloom-atlas-2026/) — *Security news* (2026-12-16)

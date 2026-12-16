@@ -677,3 +677,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [MCP Security Benchmark : Measure and Score Your MCP Server Safely](https://securityelites.com/mcp-security/mcp-security-benchmark/) — *MCP Security* (2026-12-16)
 - [RAG Threat Modelling](https://securityelites.com/rag-security-guide/rag-threat-modelling/) — *OWASP LLM Top 10* (2026-12-16)
 - [AI agents ran destructive commands without approval on 1 in 14 endpoints, Bloom says](https://securityelites.com/news/ai-agents-unapproved-commands-bloom-atlas-2026/) — *Security news* (2026-12-16)
+- [LLM API Authentication Weaknesses : Find and fix exposed keys, endpoints](https://securityelites.com/llm-security/llm-api-authentication/) — *OWASP LLM Top 10* (2026-12-16)

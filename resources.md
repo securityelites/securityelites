@@ -671,3 +671,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Writing AI Red Team Test Cases](https://securityelites.com/ai-red-teaming-guide/ai-red-team-test-cases/) — *Red Team* (2026-12-16)
 - [Detect Rogue AI Agents: Spot Misbheaving Agents before they cause Harm](https://securityelites.com/agentic-ai-security/rogue-ai-agents/) — *Agentic AI* (2026-12-16)
 - [LLM Model Theft : How Attackers steal AI Models and Defenses that Stop them](https://securityelites.com/llm-security/llm-model-theft/) — *OWASP LLM Top 10* (2026-12-16)
+- [Bug Bounty Methodology: A Repeatable Workflow - Six Phases with One Clear Output Every time](https://securityelites.com/ethical-hacking-roadmap/bug-bounty-methodology/) — *Bug Bounty Hunting* (2026-12-16)

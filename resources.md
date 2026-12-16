@@ -680,3 +680,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [LLM API Authentication Weaknesses : Find and fix exposed keys, endpoints](https://securityelites.com/llm-security/llm-api-authentication/) — *OWASP LLM Top 10* (2026-12-16)
 - [RAG Security Testing : Test for data leaks and tenant breaches](https://securityelites.com/rag-security-guide/rag-security-testing/) — *OWASP LLM Top 10* (2026-12-16)
 - [AI Agent Attack Surface Mapping](https://securityelites.com/agentic-ai-security/ai-agent-attack-surface/) — *Agentic AI* (2026-12-16)
+- [LLM Input Validation](https://securityelites.com/llm-security/llm-input-validation/) — *Prompt Injection* (2026-12-16)

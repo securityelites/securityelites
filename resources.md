@@ -681,3 +681,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [RAG Security Testing : Test for data leaks and tenant breaches](https://securityelites.com/rag-security-guide/rag-security-testing/) — *OWASP LLM Top 10* (2026-12-16)
 - [AI Agent Attack Surface Mapping](https://securityelites.com/agentic-ai-security/ai-agent-attack-surface/) — *Agentic AI* (2026-12-16)
 - [LLM Input Validation](https://securityelites.com/llm-security/llm-input-validation/) — *Prompt Injection* (2026-12-16)
+- [Attackers exploit critical FortiWeb flaw CVE-2026-142383 to plant admin accounts](https://securityelites.com/news/fortiweb-cve-2026-142383-rogue-admin-accounts/) — *Security news* (2026-12-16)

@@ -673,3 +673,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [LLM Model Theft : How Attackers steal AI Models and Defenses that Stop them](https://securityelites.com/llm-security/llm-model-theft/) — *OWASP LLM Top 10* (2026-12-16)
 - [Bug Bounty Methodology: A Repeatable Workflow - Six Phases with One Clear Output Every time](https://securityelites.com/ethical-hacking-roadmap/bug-bounty-methodology/) — *Bug Bounty Hunting* (2026-12-16)
 - [Allstate says November outage was caused by AI-driven cyberattacks, in SEC filing](https://securityelites.com/news/allstate-outage-ai-driven-cyberattacks-sec-filing/) — *Security news* (2026-12-16)
+- [RAG Retrieval Manipulation : How Attackers Poison Search Results in AI Systems](https://securityelites.com/rag-security-guide/rag-retrieval-manipulation/) — *LLM Hacking* (2026-12-16)

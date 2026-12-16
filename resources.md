@@ -667,3 +667,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [MCP Server Monitoring](https://securityelites.com/mcp-security/mcp-server-monitoring/) — *MCP Security* (2026-12-15)
 - [AI-driven attack hijacks DEUTZ SerDia updates to push credential stealer](https://securityelites.com/news/deutz-serdia-update-hijack-infostealer/) — *Security news* (2026-12-15)
 - [LLM Rate Limiting and Abuse Prevention](https://securityelites.com/llm-security/llm-rate-limiting/) — *OWASP LLM Top 10* (2026-12-16)
+- [OpenAI shows AI model rewriting exploit code live against an NGINX bug](https://securityelites.com/news/openai-dynamic-weird-machine-programming-exploits/) — *Security news* (2026-12-16)

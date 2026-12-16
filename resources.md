@@ -670,3 +670,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [OpenAI shows AI model rewriting exploit code live against an NGINX bug](https://securityelites.com/news/openai-dynamic-weird-machine-programming-exploits/) — *Security news* (2026-12-16)
 - [Writing AI Red Team Test Cases](https://securityelites.com/ai-red-teaming-guide/ai-red-team-test-cases/) — *Red Team* (2026-12-16)
 - [Detect Rogue AI Agents: Spot Misbheaving Agents before they cause Harm](https://securityelites.com/agentic-ai-security/rogue-ai-agents/) — *Agentic AI* (2026-12-16)
+- [LLM Model Theft : How Attackers steal AI Models and Defenses that Stop them](https://securityelites.com/llm-security/llm-model-theft/) — *OWASP LLM Top 10* (2026-12-16)

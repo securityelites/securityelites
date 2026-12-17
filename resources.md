@@ -686,3 +686,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Google previews sandboxed testing that checks AI agents' results, not their claims](https://securityelites.com/news/google-gemini-ai-agent-sandbox-testing/) — *Security news* (2026-12-17)
 - [MCP Incident Response : Steps to contain and recover a compromised Server](https://securityelites.com/mcp-security/mcp-incident-response/) — *MCP Security* (2026-12-17)
 - [CISA adds record 22 flaws to Known Exploited Vulnerabilities catalog](https://securityelites.com/news/cisa-adds-record-22-known-exploited-vulnerabilities/) — *Security news* (2026-12-17)
+- [Cisco warns attackers are exploiting a CVSS 10 flaw in ASA and FTD firewalls](https://securityelites.com/news/cisco-asa-ftd-cve-2026-131524-exploited/) — *Security news* (2026-12-17)

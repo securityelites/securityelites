@@ -691,3 +691,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Securing Enterprise RAG Applications : Protect Retrieval, Permissions and Data in AI Systems](https://securityelites.com/rag-security-guide/enterprise-rag-security/) — *OWASP LLM Top 10* (2026-12-17)
 - [API Reconnaissance for Bug Hunters : Find Hidden APIs and Endpoints for Bounty Hunting](https://securityelites.com/ethical-hacking-roadmap/api-reconnaissance/) — *Bug Bounty Reconnaissance* (2026-12-17)
 - [AI Agent Security Testing Lab](https://securityelites.com/agentic-ai-security/ai-agent-security-testing-lab/) — *Agentic AI* (2026-12-17)
+- [LLM Security Testing Methodology](https://securityelites.com/llm-security/llm-security-testing-methodology/) — *OWASP LLM Top 10* (2026-12-17)

@@ -689,3 +689,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Cisco warns attackers are exploiting a CVSS 10 flaw in ASA and FTD firewalls](https://securityelites.com/news/cisco-asa-ftd-cve-2026-131524-exploited/) — *Security news* (2026-12-17)
 - [Automated AI Red Teaming: Scaling Attacks Safely](https://securityelites.com/ai-red-teaming-guide/automated-ai-red-teaming/) — *AI Security Testing Tools* (2026-12-17)
 - [Securing Enterprise RAG Applications : Protect Retrieval, Permissions and Data in AI Systems](https://securityelites.com/rag-security-guide/enterprise-rag-security/) — *OWASP LLM Top 10* (2026-12-17)
+- [API Reconnaissance for Bug Hunters : Find Hidden APIs and Endpoints for Bounty Hunting](https://securityelites.com/ethical-hacking-roadmap/api-reconnaissance/) — *Bug Bounty Reconnaissance* (2026-12-17)

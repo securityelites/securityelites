@@ -684,3 +684,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Attackers exploit critical FortiWeb flaw CVE-2026-142383 to plant admin accounts](https://securityelites.com/news/fortiweb-cve-2026-142383-rogue-admin-accounts/) — *Security news* (2026-12-16)
 - [DOJ emergency alert system hit via NemesIIS flaw in AI-assisted attack, reports say](https://securityelites.com/news/doj-emergency-system-nemesiis-ai-attack/) — *Security news* (2026-12-17)
 - [Google previews sandboxed testing that checks AI agents' results, not their claims](https://securityelites.com/news/google-gemini-ai-agent-sandbox-testing/) — *Security news* (2026-12-17)
+- [MCP Incident Response : Steps to contain and recover a compromised Server](https://securityelites.com/mcp-security/mcp-incident-response/) — *MCP Security* (2026-12-17)

@@ -687,3 +687,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [MCP Incident Response : Steps to contain and recover a compromised Server](https://securityelites.com/mcp-security/mcp-incident-response/) — *MCP Security* (2026-12-17)
 - [CISA adds record 22 flaws to Known Exploited Vulnerabilities catalog](https://securityelites.com/news/cisa-adds-record-22-known-exploited-vulnerabilities/) — *Security news* (2026-12-17)
 - [Cisco warns attackers are exploiting a CVSS 10 flaw in ASA and FTD firewalls](https://securityelites.com/news/cisco-asa-ftd-cve-2026-131524-exploited/) — *Security news* (2026-12-17)
+- [Automated AI Red Teaming: Scaling Attacks Safely](https://securityelites.com/ai-red-teaming-guide/automated-ai-red-teaming/) — *AI Security Testing Tools* (2026-12-17)

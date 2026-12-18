@@ -701,3 +701,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Vulnerability Validation: Proving Impact Safely and testing flaws with minimal risk](https://securityelites.com/ethical-hacking-roadmap/vulnerability-validation/) — *Ethical Hacking* (2026-12-18)
 - [Defensive Prompt Engineering 2026 — Harden Your LLM Input | AI LLM Hacking Course Day 46 of 90](https://securityelites.com/ai-llm-day-46-defensive-prompt-engineering/) — *Agentic AI* (2026-12-18)
 - [1Password breach traced to fake recruiter's coding test run on a developer's personal PC](https://securityelites.com/news/1password-breach-fake-recruiter-coding-test/) — *Security news* (2026-12-18)
+- [The Complete AI Agent Security Testing Framework: A Practical 2027 Playbook](https://securityelites.com/agentic-ai-security/ai-agent-security-testing-framework/) — *Agentic AI* (2026-12-18)

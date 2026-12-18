@@ -700,3 +700,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [VMware patches three critical VM escape and code execution flaws in ESX, Workstation and Fusion](https://securityelites.com/news/vmware-critical-vm-escape-flaws-patched/) — *Security news* (2026-12-18)
 - [Vulnerability Validation: Proving Impact Safely and testing flaws with minimal risk](https://securityelites.com/ethical-hacking-roadmap/vulnerability-validation/) — *Ethical Hacking* (2026-12-18)
 - [Defensive Prompt Engineering 2026 — Harden Your LLM Input | AI LLM Hacking Course Day 46 of 90](https://securityelites.com/ai-llm-day-46-defensive-prompt-engineering/) — *Agentic AI* (2026-12-18)
+- [1Password breach traced to fake recruiter's coding test run on a developer's personal PC](https://securityelites.com/news/1password-breach-fake-recruiter-coding-test/) — *Security news* (2026-12-18)

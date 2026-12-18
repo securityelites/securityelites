@@ -692,3 +692,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [API Reconnaissance for Bug Hunters : Find Hidden APIs and Endpoints for Bounty Hunting](https://securityelites.com/ethical-hacking-roadmap/api-reconnaissance/) — *Bug Bounty Reconnaissance* (2026-12-17)
 - [AI Agent Security Testing Lab](https://securityelites.com/agentic-ai-security/ai-agent-security-testing-lab/) — *Agentic AI* (2026-12-17)
 - [LLM Security Testing Methodology](https://securityelites.com/llm-security/llm-security-testing-methodology/) — *OWASP LLM Top 10* (2026-12-17)
+- [Garak for LLM Vulnerability Scanning: A Practical Guide](https://securityelites.com/ai-red-teaming-guide/garak-llm-scanner/) — *AI Vulnerability Scanning* (2026-12-18)

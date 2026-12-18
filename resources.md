@@ -694,3 +694,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [LLM Security Testing Methodology](https://securityelites.com/llm-security/llm-security-testing-methodology/) — *OWASP LLM Top 10* (2026-12-17)
 - [Garak for LLM Vulnerability Scanning: A Practical Guide](https://securityelites.com/ai-red-teaming-guide/garak-llm-scanner/) — *AI Vulnerability Scanning* (2026-12-18)
 - [Embedding Inversion Attacks: Can Vectors Leak Text?](https://securityelites.com/rag-security-guide/embedding-inversion-attacks/) — *OWASP LLM Top 10* (2026-12-18)
+- [Russian access broker gets 100 months for Sector16 oil and gas hacking plot](https://securityelites.com/news/revenskii-sentenced-sector16-scada-oil-gas/) — *Security news* (2026-12-18)

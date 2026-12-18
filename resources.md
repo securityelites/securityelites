@@ -697,3 +697,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Russian access broker gets 100 months for Sector16 oil and gas hacking plot](https://securityelites.com/news/revenskii-sentenced-sector16-scada-oil-gas/) — *Security news* (2026-12-18)
 - [AI Secure Development Lifecycle 2026 — Shift LLM Security Left | AI LLM Hacking Course Day 45 of 90](https://securityelites.com/ai-llm-day-45-ai-secure-development-lifecycle/) — *Agentic AI* (2026-12-18)
 - [MCP vs Traditional API Security](https://securityelites.com/mcp-security/mcp-vs-api-security/) — *MCP Security* (2026-12-18)
+- [VMware patches three critical VM escape and code execution flaws in ESX, Workstation and Fusion](https://securityelites.com/news/vmware-critical-vm-escape-flaws-patched/) — *Security news* (2026-12-18)

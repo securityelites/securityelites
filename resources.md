@@ -703,3 +703,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [1Password breach traced to fake recruiter's coding test run on a developer's personal PC](https://securityelites.com/news/1password-breach-fake-recruiter-coding-test/) — *Security news* (2026-12-18)
 - [The Complete AI Agent Security Testing Framework: A Practical 2027 Playbook](https://securityelites.com/agentic-ai-security/ai-agent-security-testing-framework/) — *Agentic AI* (2026-12-18)
 - [MCP Transport Security: stdio vs Streamable HTTP](https://securityelites.com/mcp-security/mcp-transport-security/) — *MCP Security* (2026-12-18)
+- [Cyberattacks hit Polish energy giants Orlen and Tauron, disrupting fuel sales](https://securityelites.com/news/orlen-tauron-cyberattacks-polish-energy-disruption/) — *Security news* (2026-12-18)

@@ -695,3 +695,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Garak for LLM Vulnerability Scanning: A Practical Guide](https://securityelites.com/ai-red-teaming-guide/garak-llm-scanner/) — *AI Vulnerability Scanning* (2026-12-18)
 - [Embedding Inversion Attacks: Can Vectors Leak Text?](https://securityelites.com/rag-security-guide/embedding-inversion-attacks/) — *OWASP LLM Top 10* (2026-12-18)
 - [Russian access broker gets 100 months for Sector16 oil and gas hacking plot](https://securityelites.com/news/revenskii-sentenced-sector16-scada-oil-gas/) — *Security news* (2026-12-18)
+- [AI Secure Development Lifecycle 2026 — Shift LLM Security Left | AI LLM Hacking Course Day 45 of 90](https://securityelites.com/ai-llm-day-45-ai-secure-development-lifecycle/) — *Agentic AI* (2026-12-18)

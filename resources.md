@@ -704,3 +704,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [The Complete AI Agent Security Testing Framework: A Practical 2027 Playbook](https://securityelites.com/agentic-ai-security/ai-agent-security-testing-framework/) — *Agentic AI* (2026-12-18)
 - [MCP Transport Security: stdio vs Streamable HTTP](https://securityelites.com/mcp-security/mcp-transport-security/) — *MCP Security* (2026-12-18)
 - [Cyberattacks hit Polish energy giants Orlen and Tauron, disrupting fuel sales](https://securityelites.com/news/orlen-tauron-cyberattacks-polish-energy-disruption/) — *Security news* (2026-12-18)
+- [Securing Document Ingestion Pipelines for RAG](https://securityelites.com/rag-security-guide/rag-ingestion-pipeline-security/) — *OWASP LLM Top 10* (2026-12-19)

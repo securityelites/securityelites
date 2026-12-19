@@ -712,3 +712,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [CISA adds two Acronis Backup plugin flaws for cPanel and WHM to exploited list](https://securityelites.com/news/cisa-acronis-backup-plugin-cpanel-whm-exploited/) — *Security news* (2026-12-19)
 - [Dragos names Turntag, a tenth ICS malware strain, used against US water utilities](https://securityelites.com/news/turntag-ics-malware-us-water-utilities/) — *Security news* (2026-12-19)
 - [Konami says hackers accessed up to 2.24 million Konami Style records](https://securityelites.com/news/konami-style-breach-2-24-million-accounts/) — *Security news* (2026-12-19)
+- [Local MCP Server Risks: What Runs on Your Machine](https://securityelites.com/mcp-security/local-mcp-server-risks/) — *MCP Security* (2026-12-19)

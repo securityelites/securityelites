@@ -707,3 +707,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Securing Document Ingestion Pipelines for RAG](https://securityelites.com/rag-security-guide/rag-ingestion-pipeline-security/) — *OWASP LLM Top 10* (2026-12-19)
 - [Secure LLM Output Handling 2026 — Defuse XSS, SSRF & RCE | AI LLM Hacking Course Day 47 of 90](https://securityelites.com/ai-llm-day-47-secure-llm-output-handling/) — *Agentic AI* (2026-12-19)
 - [FreshBooks offline for over 24 hours after what it calls a security threat](https://securityelites.com/news/freshbooks-offline-after-security-threat/) — *Security news* (2026-12-19)
+- [Security leaders say AI hacking tools have pushed attacks to record levels](https://securityelites.com/news/ai-hacking-tools-security-leaders-burnout/) — *Security news* (2026-12-19)

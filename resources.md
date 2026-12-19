@@ -711,3 +711,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [AI Guardrails & LLM Firewalls 2026 — What They Catch & Miss | AI LLM Hacking Course Day 48 of 90](https://securityelites.com/ai-llm-day-48-ai-guardrails-llm-firewalls/) — *Agentic AI* (2026-12-19)
 - [CISA adds two Acronis Backup plugin flaws for cPanel and WHM to exploited list](https://securityelites.com/news/cisa-acronis-backup-plugin-cpanel-whm-exploited/) — *Security news* (2026-12-19)
 - [Dragos names Turntag, a tenth ICS malware strain, used against US water utilities](https://securityelites.com/news/turntag-ics-malware-us-water-utilities/) — *Security news* (2026-12-19)
+- [Konami says hackers accessed up to 2.24 million Konami Style records](https://securityelites.com/news/konami-style-breach-2-24-million-accounts/) — *Security news* (2026-12-19)

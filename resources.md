@@ -721,3 +721,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Mitel names eight exploited MiCollab flaws; CISA orders federal patching by 21 December](https://securityelites.com/news/mitel-micollab-eight-exploited-flaws-cisa-kev/) — *Security news* (2026-12-20)
 - [MCP Security 2026 — Tool Poisoning & Rug-Pull Servers | AI LLM Hacking Course Day 50 of 90](https://securityelites.com/ai-llm-day-50-mcp-security/) — *Agentic AI* (2026-12-20)
 - [Hacker gets 100 months for aiding Russian-backed attacks on US oil and gas systems](https://securityelites.com/news/revenskii-sentenced-sector16-energy-sector-attacks/) — *Security news* (2026-12-20)
+- [MCP Sampling Security: When Servers Ask the Model](https://securityelites.com/mcp-security/mcp-sampling-security/) — *MCP Security* (2026-12-20)

@@ -718,3 +718,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [RAG Citation and Source Integrity](https://securityelites.com/rag-security-guide/rag-source-integrity/) — *Hacking AI* (2026-12-20)
 - [Testing AI Guardrails 2026 — Measure the Real Bypass Rate | AI LLM Hacking Course Day 49 of 90](https://securityelites.com/ai-llm-day-49-testing-ai-guardrails/) — *Agentic AI* (2026-12-20)
 - [LLM Application Threat Modelling : Learn to Model Attacks on LLM Apps Step by Step](https://securityelites.com/llm-security/llm-threat-modelling/) — *OWASP LLM Top 10* (2026-12-20)
+- [Mitel names eight exploited MiCollab flaws; CISA orders federal patching by 21 December](https://securityelites.com/news/mitel-micollab-eight-exploited-flaws-cisa-kev/) — *Security news* (2026-12-20)

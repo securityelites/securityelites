@@ -720,3 +720,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [LLM Application Threat Modelling : Learn to Model Attacks on LLM Apps Step by Step](https://securityelites.com/llm-security/llm-threat-modelling/) — *OWASP LLM Top 10* (2026-12-20)
 - [Mitel names eight exploited MiCollab flaws; CISA orders federal patching by 21 December](https://securityelites.com/news/mitel-micollab-eight-exploited-flaws-cisa-kev/) — *Security news* (2026-12-20)
 - [MCP Security 2026 — Tool Poisoning & Rug-Pull Servers | AI LLM Hacking Course Day 50 of 90](https://securityelites.com/ai-llm-day-50-mcp-security/) — *Agentic AI* (2026-12-20)
+- [Hacker gets 100 months for aiding Russian-backed attacks on US oil and gas systems](https://securityelites.com/news/revenskii-sentenced-sector16-energy-sector-attacks/) — *Security news* (2026-12-20)

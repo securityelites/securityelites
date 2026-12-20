@@ -722,3 +722,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [MCP Security 2026 — Tool Poisoning & Rug-Pull Servers | AI LLM Hacking Course Day 50 of 90](https://securityelites.com/ai-llm-day-50-mcp-security/) — *Agentic AI* (2026-12-20)
 - [Hacker gets 100 months for aiding Russian-backed attacks on US oil and gas systems](https://securityelites.com/news/revenskii-sentenced-sector16-energy-sector-attacks/) — *Security news* (2026-12-20)
 - [MCP Sampling Security: When Servers Ask the Model](https://securityelites.com/mcp-security/mcp-sampling-security/) — *MCP Security* (2026-12-20)
+- [Jailbreak Attacks on LLMs: How They Work and How to Defend](https://securityelites.com/llm-security/llm-jailbreak-attacks/) — *AI Jailbreaking* (2026-12-20)

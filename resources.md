@@ -715,3 +715,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Local MCP Server Risks: What Runs on Your Machine](https://securityelites.com/mcp-security/local-mcp-server-risks/) — *MCP Security* (2026-12-19)
 - [LLM Security Best Practices](https://securityelites.com/llm-security/llm-security-best-practices/) — *OWASP LLM Top 10* (2026-12-19)
 - [Promptfoo Red Team Mode: A Practical Guide](https://securityelites.com/ai-red-teaming-guide/promptfoo-red-teaming/) — *AI Security Testing Tools* (2026-12-20)
+- [RAG Citation and Source Integrity](https://securityelites.com/rag-security-guide/rag-source-integrity/) — *Hacking AI* (2026-12-20)

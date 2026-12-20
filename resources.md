@@ -717,3 +717,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Promptfoo Red Team Mode: A Practical Guide](https://securityelites.com/ai-red-teaming-guide/promptfoo-red-teaming/) — *AI Security Testing Tools* (2026-12-20)
 - [RAG Citation and Source Integrity](https://securityelites.com/rag-security-guide/rag-source-integrity/) — *Hacking AI* (2026-12-20)
 - [Testing AI Guardrails 2026 — Measure the Real Bypass Rate | AI LLM Hacking Course Day 49 of 90](https://securityelites.com/ai-llm-day-49-testing-ai-guardrails/) — *Agentic AI* (2026-12-20)
+- [LLM Application Threat Modelling : Learn to Model Attacks on LLM Apps Step by Step](https://securityelites.com/llm-security/llm-threat-modelling/) — *OWASP LLM Top 10* (2026-12-20)

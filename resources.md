@@ -723,3 +723,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Hacker gets 100 months for aiding Russian-backed attacks on US oil and gas systems](https://securityelites.com/news/revenskii-sentenced-sector16-energy-sector-attacks/) — *Security news* (2026-12-20)
 - [MCP Sampling Security: When Servers Ask the Model](https://securityelites.com/mcp-security/mcp-sampling-security/) — *MCP Security* (2026-12-20)
 - [Jailbreak Attacks on LLMs: How They Work and How to Defend](https://securityelites.com/llm-security/llm-jailbreak-attacks/) — *AI Jailbreaking* (2026-12-20)
+- [Anthropic releases Rattle, a language with proofs down to x86 machine code](https://securityelites.com/news/anthropic-rattle-verified-language-x86-proofs/) — *Security news* (2026-12-21)

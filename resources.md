@@ -727,3 +727,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [A quarter of workplace AI file uploads go through free or personal accounts](https://securityelites.com/news/workplace-ai-uploads-personal-accounts-nroc/) — *Security news* (2026-12-21)
 - [AI Agent Sandboxing: Isolating Code Execution and Tool Calls](https://securityelites.com/agentic-ai-security/ai-agent-sandboxing/) — *Agentic AI* (2026-12-21)
 - [Okta: AI-agent campaign O-UNC-103 targets US chipmakers and media since November](https://securityelites.com/news/artex-ai-attacks-target-us-chipmakers/) — *Security news* (2026-12-21)
+- [LLM Function Calling Security](https://securityelites.com/llm-security/llm-function-calling-security/) — *OWASP LLM Top 10* (2026-12-21)

@@ -724,3 +724,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [MCP Sampling Security: When Servers Ask the Model](https://securityelites.com/mcp-security/mcp-sampling-security/) — *MCP Security* (2026-12-20)
 - [Jailbreak Attacks on LLMs: How They Work and How to Defend](https://securityelites.com/llm-security/llm-jailbreak-attacks/) — *AI Jailbreaking* (2026-12-20)
 - [Anthropic releases Rattle, a language with proofs down to x86 machine code](https://securityelites.com/news/anthropic-rattle-verified-language-x86-proofs/) — *Security news* (2026-12-21)
+- [A quarter of workplace AI file uploads go through free or personal accounts](https://securityelites.com/news/workplace-ai-uploads-personal-accounts-nroc/) — *Security news* (2026-12-21)

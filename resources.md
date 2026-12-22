@@ -728,3 +728,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [AI Agent Sandboxing: Isolating Code Execution and Tool Calls](https://securityelites.com/agentic-ai-security/ai-agent-sandboxing/) — *Agentic AI* (2026-12-21)
 - [Okta: AI-agent campaign O-UNC-103 targets US chipmakers and media since November](https://securityelites.com/news/artex-ai-attacks-target-us-chipmakers/) — *Security news* (2026-12-21)
 - [LLM Function Calling Security](https://securityelites.com/llm-security/llm-function-calling-security/) — *OWASP LLM Top 10* (2026-12-21)
+- [US unseals indictment of two alleged ShinyHunters founders as Dutch murder-for-hire case opens](https://securityelites.com/news/shinyhunters-members-indicted-murder-for-hire-case/) — *Security news* (2026-12-22)

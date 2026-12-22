@@ -732,3 +732,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Apache patches 39 Traffic Server flaws, two scored CVSS 10.0](https://securityelites.com/news/apache-traffic-server-39-flaws-patched/) — *Security news* (2026-12-22)
 - [Securing Browser-Using AI Agents](https://securityelites.com/agentic-ai-security/browser-ai-agent-security/) — *Agentic AI* (2026-12-22)
 - [MCP Server Sandboxing with Containers](https://securityelites.com/mcp-security/mcp-server-sandboxing/) — *MCP Security* (2026-12-22)
+- [LLM Supply Chain Risks: Models, Datasets and Plugins](https://securityelites.com/llm-security/llm-supply-chain-risks/) — *OWASP LLM Top 10* (2026-12-22)

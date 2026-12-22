@@ -729,3 +729,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Okta: AI-agent campaign O-UNC-103 targets US chipmakers and media since November](https://securityelites.com/news/artex-ai-attacks-target-us-chipmakers/) — *Security news* (2026-12-21)
 - [LLM Function Calling Security](https://securityelites.com/llm-security/llm-function-calling-security/) — *OWASP LLM Top 10* (2026-12-21)
 - [US unseals indictment of two alleged ShinyHunters founders as Dutch murder-for-hire case opens](https://securityelites.com/news/shinyhunters-members-indicted-murder-for-hire-case/) — *Security news* (2026-12-22)
+- [Apache patches 39 Traffic Server flaws, two scored CVSS 10.0](https://securityelites.com/news/apache-traffic-server-39-flaws-patched/) — *Security news* (2026-12-22)

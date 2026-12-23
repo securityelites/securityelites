@@ -736,3 +736,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Weaviate Security Configuration Guide](https://securityelites.com/rag-security-guide/weaviate-security/) — *AI Security Testing Tools* (2026-12-23)
 - [Red Teaming Multimodal AI Systems](https://securityelites.com/ai-red-teaming-guide/multimodal-ai-red-teaming/) — *Red Team* (2026-12-23)
 - [AI Agent Permission Design: Least Privilege for Tools and APIs](https://securityelites.com/agentic-ai-security/ai-agent-least-privilege/) — *Agentic AI* (2026-12-23)
+- [MCP Gateway and Proxy Security Controls](https://securityelites.com/mcp-security/mcp-gateway-security/) — *MCP Security* (2026-12-23)

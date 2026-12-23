@@ -738,3 +738,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [AI Agent Permission Design: Least Privilege for Tools and APIs](https://securityelites.com/agentic-ai-security/ai-agent-least-privilege/) — *Agentic AI* (2026-12-23)
 - [MCP Gateway and Proxy Security Controls](https://securityelites.com/mcp-security/mcp-gateway-security/) — *MCP Security* (2026-12-23)
 - [Casio confirms Yotpo breach exposed 1,350,867 customer records](https://securityelites.com/news/casio-yotpo-breach-customer-records-exposed/) — *Security news* (2026-12-23)
+- [pgvector Security for PostgreSQL RAG Applications](https://securityelites.com/rag-security-guide/pgvector-security/) — *AI Security Testing Tools* (2026-12-23)

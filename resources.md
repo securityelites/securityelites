@@ -735,3 +735,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [LLM Supply Chain Risks: Models, Datasets and Plugins](https://securityelites.com/llm-security/llm-supply-chain-risks/) — *OWASP LLM Top 10* (2026-12-22)
 - [Weaviate Security Configuration Guide](https://securityelites.com/rag-security-guide/weaviate-security/) — *AI Security Testing Tools* (2026-12-23)
 - [Red Teaming Multimodal AI Systems](https://securityelites.com/ai-red-teaming-guide/multimodal-ai-red-teaming/) — *Red Team* (2026-12-23)
+- [AI Agent Permission Design: Least Privilege for Tools and APIs](https://securityelites.com/agentic-ai-security/ai-agent-least-privilege/) — *Agentic AI* (2026-12-23)

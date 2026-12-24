@@ -742,3 +742,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [AI Red Teaming for Safety Policies and Harmful Content](https://securityelites.com/ai-red-teaming-guide/ai-safety-red-teaming/) — *AI Jailbreaking* (2026-12-24)
 - [Securing AI Agents 2026 — Least Privilege & Human-in-the-Loop | AI LLM Hacking Course Day 51 of 90](https://securityelites.com/ai-llm-day-51-securing-ai-agents/) — *Agentic AI* (2026-12-24)
 - [Anthropic says maintainers fixed 21,337 flaws found by its OSS Scanner](https://securityelites.com/news/anthropic-oss-scanner-21337-vulnerabilities-fixed/) — *Security news* (2026-12-24)
+- [AI Coding Assistant Security 2026 — Rules Injection & Slopsquatting | AI LLM Hacking Course Day 52 of 90](https://securityelites.com/ai-llm-day-52-ai-coding-assistant-security/) — *Agentic AI* (2026-12-24)

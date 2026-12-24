@@ -740,3 +740,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Casio confirms Yotpo breach exposed 1,350,867 customer records](https://securityelites.com/news/casio-yotpo-breach-customer-records-exposed/) — *Security news* (2026-12-23)
 - [pgvector Security for PostgreSQL RAG Applications](https://securityelites.com/rag-security-guide/pgvector-security/) — *AI Security Testing Tools* (2026-12-23)
 - [AI Red Teaming for Safety Policies and Harmful Content](https://securityelites.com/ai-red-teaming-guide/ai-safety-red-teaming/) — *AI Jailbreaking* (2026-12-24)
+- [Securing AI Agents 2026 — Least Privilege & Human-in-the-Loop | AI LLM Hacking Course Day 51 of 90](https://securityelites.com/ai-llm-day-51-securing-ai-agents/) — *Agentic AI* (2026-12-24)

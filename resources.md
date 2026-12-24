@@ -745,3 +745,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [AI Coding Assistant Security 2026 — Rules Injection & Slopsquatting | AI LLM Hacking Course Day 52 of 90](https://securityelites.com/ai-llm-day-52-ai-coding-assistant-security/) — *Agentic AI* (2026-12-24)
 - [Multi-Agent Orchestration Security: Securing Planner and Worker Agents](https://securityelites.com/agentic-ai-security/multi-agent-system-security/) — *Agentic AI* (2026-12-24)
 - [Securing Remote MCP Servers in Production](https://securityelites.com/mcp-security/remote-mcp-server-security/) — *MCP Security* (2026-12-24)
+- [NHG Health breach hits 1.1 million in Singapore via feedback survey app](https://securityelites.com/news/nhg-health-data-breach-1-1-million-singapore/) — *Security news* (2026-12-24)

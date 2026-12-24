@@ -739,3 +739,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [MCP Gateway and Proxy Security Controls](https://securityelites.com/mcp-security/mcp-gateway-security/) — *MCP Security* (2026-12-23)
 - [Casio confirms Yotpo breach exposed 1,350,867 customer records](https://securityelites.com/news/casio-yotpo-breach-customer-records-exposed/) — *Security news* (2026-12-23)
 - [pgvector Security for PostgreSQL RAG Applications](https://securityelites.com/rag-security-guide/pgvector-security/) — *AI Security Testing Tools* (2026-12-23)
+- [AI Red Teaming for Safety Policies and Harmful Content](https://securityelites.com/ai-red-teaming-guide/ai-safety-red-teaming/) — *AI Jailbreaking* (2026-12-24)

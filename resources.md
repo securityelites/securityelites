@@ -753,3 +753,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [LLM Memory Security 2026 — Persistent Memory Poisoning | AI LLM Hacking Course Day 53 of 90](https://securityelites.com/ai-llm-day-53-llm-memory-security/) — *Agentic AI* (2026-12-25)
 - [Orlen ransomware and Tauron breach hit Polish energy sector](https://securityelites.com/news/orlen-tauron-polish-energy-cyberattacks/) — *Security news* (2026-12-25)
 - [AI Agent Logging and Audit Trails for Security Teams](https://securityelites.com/agentic-ai-security/ai-agent-audit-logging/) — *Agentic AI* (2026-12-25)
+- [Validating LLM Responses Before They Reach Users](https://securityelites.com/llm-security/llm-output-validation/) — *OWASP LLM Top 10* (2026-12-25)

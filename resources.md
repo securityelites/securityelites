@@ -750,3 +750,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [AI agents running ARTEX framework hit 51 US government bodies, SOCRadar says](https://securityelites.com/news/artex-ai-agents-target-us-government-suppliers/) — *Security news* (2026-12-25)
 - [AI Red Teaming Career Path: Skills and Certifications](https://securityelites.com/ai-red-teaming-guide/ai-red-teaming-career/) — *Cyber Security Career* (2026-12-25)
 - [Chroma and Local Vector Store Security](https://securityelites.com/rag-security-guide/chroma-vector-store-security/) — *AI Security Testing Tools* (2026-12-25)
+- [LLM Memory Security 2026 — Persistent Memory Poisoning | AI LLM Hacking Course Day 53 of 90](https://securityelites.com/ai-llm-day-53-llm-memory-security/) — *Agentic AI* (2026-12-25)

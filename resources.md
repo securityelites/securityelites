@@ -749,3 +749,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [LLM Hallucination Risks in Security-Critical Applications](https://securityelites.com/llm-security/llm-hallucination-risks/) — *OWASP LLM Top 10* (2026-12-25)
 - [AI agents running ARTEX framework hit 51 US government bodies, SOCRadar says](https://securityelites.com/news/artex-ai-agents-target-us-government-suppliers/) — *Security news* (2026-12-25)
 - [AI Red Teaming Career Path: Skills and Certifications](https://securityelites.com/ai-red-teaming-guide/ai-red-teaming-career/) — *Cyber Security Career* (2026-12-25)
+- [Chroma and Local Vector Store Security](https://securityelites.com/rag-security-guide/chroma-vector-store-security/) — *AI Security Testing Tools* (2026-12-25)

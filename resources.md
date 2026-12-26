@@ -756,3 +756,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Validating LLM Responses Before They Reach Users](https://securityelites.com/llm-security/llm-output-validation/) — *OWASP LLM Top 10* (2026-12-25)
 - [MITRE ATLAS for AI Red Teams](https://securityelites.com/ai-red-teaming-guide/mitre-atlas/) — *Red Team* (2026-12-26)
 - [RAG Chatbot Security for Customer Support](https://securityelites.com/rag-security-guide/rag-chatbot-security/) — *OWASP LLM Top 10* (2026-12-26)
+- [Advanced Multimodal AI Attacks 2026 — Image & Audio Injection | AI LLM Hacking Course Day 54 of 90](https://securityelites.com/ai-llm-day-54-advanced-multimodal-attacks/) — *Agentic AI* (2026-12-26)

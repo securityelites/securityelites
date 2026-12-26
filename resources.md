@@ -755,3 +755,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [AI Agent Logging and Audit Trails for Security Teams](https://securityelites.com/agentic-ai-security/ai-agent-audit-logging/) — *Agentic AI* (2026-12-25)
 - [Validating LLM Responses Before They Reach Users](https://securityelites.com/llm-security/llm-output-validation/) — *OWASP LLM Top 10* (2026-12-25)
 - [MITRE ATLAS for AI Red Teams](https://securityelites.com/ai-red-teaming-guide/mitre-atlas/) — *Red Team* (2026-12-26)
+- [RAG Chatbot Security for Customer Support](https://securityelites.com/rag-security-guide/rag-chatbot-security/) — *OWASP LLM Top 10* (2026-12-26)

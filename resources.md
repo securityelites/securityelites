@@ -770,3 +770,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Computer-Use & Browser Agent Hijacking 2026 | AI LLM Hacking Course Day 56 of 90](https://securityelites.com/ai-llm-day-56-computer-use-agent-security/) — *Agentic AI* (2026-12-27)
 - [More than 50 Chinese payment firms reportedly hit by AI-assisted attacks](https://securityelites.com/news/china-payment-firms-ai-assisted-cyberattacks/) — *Security news* (2026-12-27)
 - [Red Teaming AI Code Assistants](https://securityelites.com/ai-red-teaming-guide/ai-code-assistant-red-teaming/) — *Red Team* (2026-12-27)
+- [Vodafone confirms cyberattack hit fewer than 25,000 UK customers on 22 December](https://securityelites.com/news/vodafone-data-breach-under-25000-uk-customers/) — *Security news* (2026-12-27)

@@ -760,3 +760,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Web Cache Poisoning — Unkeyed Inputs, Cache Keys and Stored Attacks at Scale | Bug Bounty Course Day 41 of 60](https://securityelites.com/day-41-web-cache-poisoning-bug-bounty/) — *Bug Bounty Course* (2026-12-26)
 - [AI Agent Secrets Management: Keeping API Keys Out of Prompts and Memory](https://securityelites.com/agentic-ai-security/ai-agent-secrets-management/) — *Agentic AI* (2026-12-26)
 - [MCP Credential Storage and Token Leakage](https://securityelites.com/mcp-security/mcp-token-leakage/) — *MCP Security* (2026-12-26)
+- [LLM Guardrails: Input and Output Filtering Compared](https://securityelites.com/llm-security/llm-guardrails/) — *OWASP LLM Top 10* (2026-12-27)

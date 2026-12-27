@@ -761,3 +761,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [AI Agent Secrets Management: Keeping API Keys Out of Prompts and Memory](https://securityelites.com/agentic-ai-security/ai-agent-secrets-management/) — *Agentic AI* (2026-12-26)
 - [MCP Credential Storage and Token Leakage](https://securityelites.com/mcp-security/mcp-token-leakage/) — *MCP Security* (2026-12-26)
 - [LLM Guardrails: Input and Output Filtering Compared](https://securityelites.com/llm-security/llm-guardrails/) — *OWASP LLM Top 10* (2026-12-27)
+- [AI Threat Emulation: Building Adversary Profiles](https://securityelites.com/ai-red-teaming-guide/ai-threat-emulation/) — *Red Team* (2026-12-27)

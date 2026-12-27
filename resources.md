@@ -769,3 +769,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Voice AI Attacks Real time 2026 — Transcription Injection & Voice Clones | AI LLM Hacking Course Day 55 of 90](https://securityelites.com/ai-llm-day-55-voice-ai-attacks/) — *Agentic AI* (2026-12-27)
 - [Computer-Use & Browser Agent Hijacking 2026 | AI LLM Hacking Course Day 56 of 90](https://securityelites.com/ai-llm-day-56-computer-use-agent-security/) — *Agentic AI* (2026-12-27)
 - [More than 50 Chinese payment firms reportedly hit by AI-assisted attacks](https://securityelites.com/news/china-payment-firms-ai-assisted-cyberattacks/) — *Security news* (2026-12-27)
+- [Red Teaming AI Code Assistants](https://securityelites.com/ai-red-teaming-guide/ai-code-assistant-red-teaming/) — *Red Team* (2026-12-27)

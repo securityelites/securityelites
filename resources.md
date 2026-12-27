@@ -764,3 +764,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [AI Threat Emulation: Building Adversary Profiles](https://securityelites.com/ai-red-teaming-guide/ai-threat-emulation/) — *Red Team* (2026-12-27)
 - [Using PyRIT to Automate AI Red Team Tests - Test AI Models for Vulnerabilities using automated Red Teaming](https://securityelites.com/ai-red-teaming-guide/pyrit-ai-red-teaming/) — *AI Attack Framework Tools* (2026-12-27)
 - [Writing Professional Bug Reports - Reports that pays in Bug Bounty Hunting](https://securityelites.com/ethical-hacking-roadmap/bug-report-writing/) — *Bug Bounty Reports* (2026-12-27)
+- [LangChain RAG Security: Loaders, Retrievers and Chains](https://securityelites.com/rag-security-guide/langchain-rag-security/) — *OWASP LLM Top 10* (2026-12-27)

@@ -762,3 +762,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [MCP Credential Storage and Token Leakage](https://securityelites.com/mcp-security/mcp-token-leakage/) — *MCP Security* (2026-12-26)
 - [LLM Guardrails: Input and Output Filtering Compared](https://securityelites.com/llm-security/llm-guardrails/) — *OWASP LLM Top 10* (2026-12-27)
 - [AI Threat Emulation: Building Adversary Profiles](https://securityelites.com/ai-red-teaming-guide/ai-threat-emulation/) — *Red Team* (2026-12-27)
+- [Using PyRIT to Automate AI Red Team Tests - Test AI Models for Vulnerabilities using automated Red Teaming](https://securityelites.com/ai-red-teaming-guide/pyrit-ai-red-teaming/) — *AI Attack Framework Tools* (2026-12-27)

@@ -773,3 +773,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Vodafone confirms cyberattack hit fewer than 25,000 UK customers on 22 December](https://securityelites.com/news/vodafone-data-breach-under-25000-uk-customers/) — *Security news* (2026-12-27)
 - [LlamaIndex Security: Hardening Indexes, Query Engines and Connectors](https://securityelites.com/rag-security-guide/llamaindex-rag-security/) — *Hacking AI* (2026-12-27)
 - [AI Agent Excessive Agency: Limiting What Autonomous Agents Can Do](https://securityelites.com/agentic-ai-security/ai-agent-excessive-agency/) — *Agentic AI* (2026-12-28)
+- [Securing LLM Chatbots on Websites](https://securityelites.com/llm-security/llm-chatbot-security/) — *OWASP LLM Top 10* (2026-12-28)

@@ -774,3 +774,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [LlamaIndex Security: Hardening Indexes, Query Engines and Connectors](https://securityelites.com/rag-security-guide/llamaindex-rag-security/) — *Hacking AI* (2026-12-27)
 - [AI Agent Excessive Agency: Limiting What Autonomous Agents Can Do](https://securityelites.com/agentic-ai-security/ai-agent-excessive-agency/) — *Agentic AI* (2026-12-28)
 - [Securing LLM Chatbots on Websites](https://securityelites.com/llm-security/llm-chatbot-security/) — *OWASP LLM Top 10* (2026-12-28)
+- [Securing AI Coding Agents in Development Pipelines](https://securityelites.com/agentic-ai-security/ai-coding-agent-security/) — *Agentic AI* (2026-12-28)

@@ -775,3 +775,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [AI Agent Excessive Agency: Limiting What Autonomous Agents Can Do](https://securityelites.com/agentic-ai-security/ai-agent-excessive-agency/) — *Agentic AI* (2026-12-28)
 - [Securing LLM Chatbots on Websites](https://securityelites.com/llm-security/llm-chatbot-security/) — *OWASP LLM Top 10* (2026-12-28)
 - [Securing AI Coding Agents in Development Pipelines](https://securityelites.com/agentic-ai-security/ai-coding-agent-security/) — *Agentic AI* (2026-12-28)
+- [Free pathbreak-audit tool flags AWS roles that could grant themselves admin](https://securityelites.com/news/pathbreak-audit-aws-privilege-escalation-scanner/) — *Security news* (2026-12-28)

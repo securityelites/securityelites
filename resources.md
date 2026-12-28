@@ -778,3 +778,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [Free pathbreak-audit tool flags AWS roles that could grant themselves admin](https://securityelites.com/news/pathbreak-audit-aws-privilege-escalation-scanner/) — *Security news* (2026-12-28)
 - [MCP Confused Deputy Attacks](https://securityelites.com/mcp-security/mcp-confused-deputy/) — *MCP Security* (2026-12-28)
 - [MCP Cross-Server Data Leakage](https://securityelites.com/mcp-security/mcp-cross-server-data-leakage/) — *MCP Security* (2026-12-28)
+- [PII Redaction for LLM Applications](https://securityelites.com/llm-security/pii-redaction-llm/) — *LLM Hacking* (2026-12-28)

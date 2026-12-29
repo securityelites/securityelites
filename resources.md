@@ -780,3 +780,4 @@ Curated cybersecurity articles, guides, and tutorials.
 - [MCP Cross-Server Data Leakage](https://securityelites.com/mcp-security/mcp-cross-server-data-leakage/) — *MCP Security* (2026-12-28)
 - [PII Redaction for LLM Applications](https://securityelites.com/llm-security/pii-redaction-llm/) — *LLM Hacking* (2026-12-28)
 - [Testing Authorization in AI Applications: Roles, Tenants and Tools](https://securityelites.com/ai-red-teaming-guide/ai-authorization-testing/) — *AI Security Testing Tools* (2026-12-29)
+- [Anthropic pulls hidden Umber Finch device scanner from Claude Desktop](https://securityelites.com/news/anthropic-removes-claude-desktop-umber-finch-scanner/) — *Security news* (2026-12-29)
